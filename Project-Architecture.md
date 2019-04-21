@@ -3,7 +3,7 @@ This project was made using a MEAN(Mongo Express Angular Node) stack.
 ## Pages
 The project is comprised of the following pages: 
 * About page - Talks about the fictional company emart
-![about page](https://github.com/Ultan-Kearns/eCommerceApp/tree/master/Images/aboutpage.png)
+![](https://github.com/Ultan-Kearns/eCommerceApp/tree/master/Images/aboutpage.png)
 * Account page - Allows user to change account details
 * Books page - Categories page containing books
 ![Book page](https://github.com/Ultan-Kearns/eCommerceApp/tree/master/Images/bookpage.png)
