@@ -7,7 +7,7 @@ This project was made using a MEAN(Mongo,Express,Angular,Node) stack and will pr
 ## How we use the application
 To start application use ng serve in project directory to start the angular application, then open a new terminal navigate to backend and type node Server.js to start the server.
 
-## Why we chose a MEAN stack
+## Mean Stack information and justification
 MEAN(Mongo Express Angular and Node) is great for building websites fast and it utilizes angular which is ubiquitous in the modern software development environment.  It is also very easy to write maintainable code due to each page being broken into a component which has it's own functions which will reduce complexity greatly. Angular also has many great packages for UI design, security and many other types of functionality which we will utilize in this application.  The design of angular allows the page to update asynchronously which reduces the load time for the user and allows for a much smoother user experience.  Node is fantastic also, as it allows us to install a tonne of useful packages with a simple npm i command.  From the above statements it is clear why we chose a MEAN stack.
 
 ## Project Goals
