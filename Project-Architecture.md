@@ -15,3 +15,6 @@ The project is comprised of the following pages:
 * Register page - Allows user to register for the site
 * Sports Page - Categories page for sports
 * Support page - Allows user to submit bugs about site
+
+## Routing
+The project uses angular routing to navigate the project pages. All pages that can be routed are defined in App-routing.module file, which defines the path to each file the user needs to access.  The application uses @angular/routing module to navigate to the pages in the project.  All the routes are defined in the Routes array.
