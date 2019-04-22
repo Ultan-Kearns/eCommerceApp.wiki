@@ -1,5 +1,8 @@
 # Things we learned in this project
 
-### BackEnd
+## Ross
+I learned a lot about web design and architecture. I learned a lot about teamwork and communication. I also got a deeper understanding of mongoDB as well and angular.
 
-I learned a lot about how the backend works
+
+
+## Ultan
