@@ -8,7 +8,10 @@ The website is broken into various categories as you might expect from an ecomme
 
 ## Sign in/ Register
 
-*To be filled in 
+The user can sign in to the site. They need to sign in to purchase items. If they have not done so already they can register. An authentication email will be sent to them
+
 ## Purchasing an item 
+
+To purchase an item just simply click add to cart and the item will appear in the users cart. They can then proceed to checkout in order to complete the purchase
 
 *To be filled in 
