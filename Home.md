@@ -11,11 +11,11 @@ To start application use ng serve in project directory to start the angular appl
 MEAN(Mongo Express Angular and Node) is great for building websites fast and it utilizes angular which is ubiquitous in the modern software development environment.  It is also very easy to write maintainable code due to each page being broken into a component which has it's own functions which will reduce complexity greatly. Angular also has many great packages for UI design, security and many other types of functionality which we will utilize in this application.  The design of angular allows the page to update asynchronously which reduces the load time for the user and allows for a much smoother user experience.  Node is fantastic also, as it allows us to install a tonne of useful packages with a simple npm i command.  From the above statements it is clear why we chose a MEAN stack.
 
 ## Project Goals
-* Allow user to login to application
-* Allow user to purchase items from site
-* Allow user to enter and change information stored on site
-* Allow user to create accounts
-* Allow user to submit bugs with site
-* Allow user to navigate site easily
-* Make UI intuitive
-* Allow user to navigate by category
+* Allow user to login to application - Completed authentication need to keep session active
+* Allow user to purchase items from site - in progress
+* Allow user to enter and change information stored on site - in progress
+* Allow user to create accounts - Completed
+* Allow user to submit bugs with site - Completed
+* Allow user to navigate site easily - Completed
+* Make UI intuitive - Completed
+* Allow user to navigate by category - Completed
