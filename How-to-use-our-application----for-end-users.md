@@ -15,14 +15,13 @@ Here the user is presented with 2 boxes one for email and one for password which
 
 From the login page the user can navigate to the Register Page or the forgot password page by hitting the register button or forgot password button.
 The register page looks like this
-![register page](https://github.com/Ultan-Kearns/eCommerceApp/blob/master/Images/registerpage.png)
+![Register Page](https://github.com/Ultan-Kearns/eCommerceApp/blob/master/Images/registerpage.png)
 Notes about register page
 * The age must be greater than 18
 * The name has a max length of 50
 * The address has a min length of 10 and a max length of 50
 * The password has a min length of 6 and a max of 200
 * Hit submit to add the user and be able to login
-https://github.com/Ultan-Kearns/eCommerceApp/blob/master/Images/registerpage.png
 
 The forgot password page is also accessible from the login page which looks like this
 ![Forgot page picture](https://github.com/Ultan-Kearns/eCommerceApp/blob/master/Images/forgotpage.png)
@@ -33,6 +32,10 @@ Notes about forgot page
 
 In addition to the above pages you can shop by category by hitting the shop by department button which will list all sections of the site, a typical page looks like this
 
-https://github.com/Ultan-Kearns/eCommerceApp/blob/master/Images/bookpage.png
+![Picture of book page](https://github.com/Ultan-Kearns/eCommerceApp/blob/master/Images/bookpage.png)
 
 The items price, rating and image are shown hit the add to cart button to add it to your cart.
+
+You can access your cart by hitting the cart button on the my cart button on the top of application which will contain a list of all the items you purchased and the price as well as a checkout button and a button to delete items.
+
+Finally you can change your password in the my account page.
