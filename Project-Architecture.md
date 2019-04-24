@@ -12,11 +12,11 @@ The project is comprised of the following pages:
 ![Deal page](https://github.com/Ultan-Kearns/eCommerceApp/blob/master/Images/dealspage.png)
 * Electronics page - Categories page for electronics
 ![Picture of electronics page](https://github.com/Ultan-Kearns/eCommerceApp/blob/master/Images/electronicspage.png)
-* Forgot page - Allows user to enter email then sends the password to email specified
+* Forgot page - Allows user to enter email then sends the password to email specified, works by sending request to the backend through the retrieve service which will take the email at the end of the URL and send the email to the specified email.
 ![Forgotpage picture](https://github.com/Ultan-Kearns/eCommerceApp/blob/master/Images/forgotpage.png)
 * Homepage - Home page for project
 ![Homepage](https://github.com/Ultan-Kearns/eCommerceApp/blob/master/Images/homepage.png)
-* Login page - Allows user to login
+* Login page - Allows user to login, works by taking the parameters entered and appending them to the retrieve service request to backend.  If the password and account number are correct the user is logged in and returned to homepage else the user is informed that the information is incorrect and is not logged in.
 ![Picture of login page](https://github.com/Ultan-Kearns/eCommerceApp/blob/master/Images/loginpage.png)
 * Outdoors page - categories page for outdoor goods
 ![Picture of outdoors page](https://github.com/Ultan-Kearns/eCommerceApp/blob/master/Images/outdoorpage.png)
