@@ -12,6 +12,9 @@ The user can sign in to the site. They need to sign in to purchase items. If the
 
 ## Purchasing an item 
 
-To purchase an item just simply click add to cart and the item will appear in the users cart. They can then proceed to checkout in order to complete the purchase
+To purchase an item just simply click add to cart and the item will appear in the users cart. They can then proceed to checkout in order to complete the purchase.
 
-*To be filled in 
+## Scalability
+
+Items can be easily added to the database and displayed on the webpage as they become available. This is a huge advantage of the MEAN stack as it can be easily scaled
+
