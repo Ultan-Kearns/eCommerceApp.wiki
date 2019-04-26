@@ -1,7 +1,11 @@
 # Things we learned in this project
 
 ## Ross
-I learned a lot about web design and architecture. I learned a lot about teamwork and communication. I also got a deeper understanding of mongoDB as well and angular.
+I learned a lot about web design and architecture. I learned a lot about teamwork and communication. I also got a deeper understanding of mongoDB as well and angular. I learned a lot about working in a pragmatic manner. This could still be improved as closer to the semester end my commitment to the project waned slightly due to other assignments.
+
+I also learned about clean code. Working in a team has meant I had to consider someone else when writing the code. It wasn't enough to just get it to work, It had to eligible to whoever was working on the project
+
+//write more here 
 
 
 
